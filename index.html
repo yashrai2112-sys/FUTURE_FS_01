@@ -111,11 +111,11 @@ Computer Networks and Internet Protocol</p></details><details><summary>How I lea
 <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
 <label>Email<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
 <label>Message<textarea name="message" rows="4" required maxlength="3000"></textarea></label>
-<button id="send" disabled>Send message ↗</button><p id="status" role="status">Email delivery has not been connected yet.</p></form></section>
+<button id="send" disabled>Send message ↗</button><p id="status" role="status"></p></form></section>
 </main>
 <footer><span id="copyright"></span><a href="#top">Back to top ↑</a></footer>
 <script>
-const profile = { formId: "" };
+const profile = { formId: "xjyrpbwy" };
 const byId = id => document.getElementById(id);
 byId('copyright').textContent = '© ' + new Date().getFullYear() + ' Yash Sharma';
 byId('theme').onclick = () => {
@@ -131,7 +131,7 @@ window.onbeforeprint = () => {
 window.onafterprint = () => closed.forEach(item => item.open = false);
 byId('print').onclick = () => window.print();
 
-// Only the public Formspree ID belongs in profile.js.
+// Submit the contact form using the public Formspree ID above.
 const form = byId('messageForm');
 const statusText = byId('status');
 const send = byId('send');
